@@ -19,8 +19,8 @@
 <meta name="twitter:description" content="Shop SAVA, VOOK and ELVES carbon road bikes, configure a TAVELO Arow, or explore TFSA frames. Compare prices, sizes and specifications at Cyclify India.">
 <meta name="twitter:image" content="https://cyclify.in/assets/products/elves-falath-evo-plus-2.png">
 <script src="assets/js/product-routes.js?v=a8eb90b98d"></script>
-<script src="assets/js/catalog-bikes-frames.js?v=1e1d7a6308"></script>
-<script src="assets/js/tfsa-products.js?v=39e9af9bee"></script>
+<script src="assets/js/catalog-bikes-frames.js?v=20261227-year-end"></script>
+<script src="assets/js/tfsa-products.js?v=20261227-year-end"></script>
 <style>
 
 *{
@@ -4014,6 +4014,7 @@ const filteredProducts=sortProducts(getFilteredProducts());
 const selectedCategory=categories.find(category=>category.key===activeCategory);
 const categoryLabel=selectedCategory?selectedCategory.label:"All Products";
 categorySummary.textContent=`${categoryLabel} | ${filteredProducts.length} products`;
+if(selectedCategory){document.title=`${selectedCategory.label} Bikes & Frames India | Cyclify`;const heading=document.querySelector(".page-heading");if(heading)heading.textContent=`${selectedCategory.label} Bikes & Frames`;}
 container.innerHTML="";
 
 if(!filteredProducts.length){
@@ -4190,7 +4191,7 @@ reader.readAsDataURL(file);
 })();
 </script>
 
-<script src="assets/js/site-footer.js?v=8dabfa0bae"></script>
+<script src="assets/js/site-footer.js?v=20261227-year-end"></script>
 <script type="module" src="assets/js/customer-data.js"></script>
 
 
