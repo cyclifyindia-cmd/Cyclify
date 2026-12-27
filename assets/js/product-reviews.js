@@ -66,7 +66,7 @@ console.warn("Product review structured data could not be updated",error);
 function renderReviews(reviews){
 const list=document.getElementById("productReviews");
 if(!reviews.length){
-list.innerHTML='<div class="reviews-empty">No customer reviews yet. Delivered-order customers can review this product from My Orders.</div>';
+list.innerHTML='<div class="reviews-empty">No customer reviews yet. Delivered-order customers can review this product from My Orders. Questions about this product? <a href="https://wa.me/message/MLT2FFSAEYGIP1" target="_blank" rel="noopener">Ask on WhatsApp (74184 98045)</a>.</div>';
 return;
 }
 const average=reviews.reduce((sum,review)=>sum+Number(review.rating||0),0)/reviews.length;
@@ -93,9 +93,14 @@ updateStructuredData(reviews,average);
 }
 
 async function loadReviews(){
-if(!product)return;
+const list=document.getElementById("productReviews");
+if(!list)return;
+if(!product){list.innerHTML='<div class="reviews-empty">No customer reviews yet. Questions about this product? <a href="https://wa.me/message/MLT2FFSAEYGIP1" target="_blank" rel="noopener">Ask on WhatsApp (74184 98045)</a>.</div>';return;}
 try{
-const snapshot=await getDocs(query(collection(db,"productReviews",String(product.id),"reviews"),where("status","==","approved")));
+const snapshot=await Promise.race([
+getDocs(query(collection(db,"productReviews",String(product.id),"reviews"),where("status","==","approved"))),
+new Promise((_,reject)=>setTimeout(()=>reject(new Error("Reviews timed out")),6000))
+]);
 const reviews=snapshot.docs.map(item=>item.data()).filter(review=>
 review.status==="approved"&&review.verifiedPurchase===true&&
 Number.isInteger(review.rating)&&review.rating>=1&&review.rating<=5&&
@@ -105,7 +110,7 @@ typeof review.comment==="string"&&review.comment.trim().length>0
 renderReviews(reviews);
 }catch(error){
 console.error("Approved product reviews could not be loaded",error);
-document.getElementById("productReviews").innerHTML='<div class="reviews-empty">Customer reviews are temporarily unavailable.</div>';
+list.innerHTML='<div class="reviews-empty">No customer reviews to show right now. Questions about this product? <a href="https://wa.me/message/MLT2FFSAEYGIP1" target="_blank" rel="noopener">Ask on WhatsApp (74184 98045)</a>.</div>';
 }
 }
 

@@ -360,11 +360,14 @@ def import_polygon(path, products, audit):
             variants.append({"key": key_for("polygon", year, name, colour, size), "size": size, "colour": colour, "build": "", "price": price, "mrp": max(mrp, price), "available": qty > 0, "stockStatus": "available" if qty > 0 else "coming-soon", "stockQuantity": qty, "image": image_path, **({"gtin": gtin(row[10])} if gtin(row[10]) else {})})
             sizes.append(size)
         chosen = min([v for v in variants if v["available"]] or variants, key=lambda v: v["price"])
-        is_mtb = any(token in f"{category} {name}".casefold() for token in ("mountain", "mtb", "siskiu", "xtrada", "syncline", "premier", "heist"))
+        lowered_name = name.casefold()
+        is_mtb = any(token in f"{category} {name}".casefold() for token in ("mountain", "mtb", "cascade", "collosus", "siskiu", "xtrada", "syncline", "premier", "relic", "rudge"))
+        is_hybrid = any(token in lowered_name for token in ("path", "heist", "urbano", "zeta", "impression"))
+        polygon_main = "mountain-bikes" if is_mtb else ("road-and-hybrid-bikes" if is_hybrid else "road-bikes")
         products.append(product(
             product_id=930000 + offset, name=f"Polygon {name} {year} - {colour}", brand="Polygon", model=clean(rows[0][10]) or name,
             price=chosen["price"], mrp=chosen["mrp"], stock=sum(v["stockQuantity"] for v in variants), images=[image_path],
-            page="bikes-frames.html", label="Bikes & Frames", main="mountain-bikes" if is_mtb else "road-bikes", sub=category.casefold(),
+            page="bikes-frames.html", label="Bikes & Frames", main=polygon_main, sub=category.casefold(),
             description=f"Polygon {name} {year} in {colour}. Choose an available size before checkout.",
             specs=["Brand : Polygon", f"Year : {year}", f"Category : {category}", f"Colour : {colour}"],
             variants=variants, sizes=list(dict.fromkeys(sizes)), colours=[colour], source_url=source_url))
@@ -436,10 +439,12 @@ def import_merida(path, products, audit):
         lowered = model.casefold()
         is_frame = "frame" in lowered
         is_mtb = any(token in lowered for token in ("big nine", "big seven", "one-twenty"))
+        is_hybrid = any(token in lowered for token in ("crossway", "speeder"))
+        merida_main = "frames" if is_frame else ("mountain-bikes" if is_mtb else ("road-and-hybrid-bikes" if is_hybrid else "road-bikes"))
         products.append(product(
             product_id=931000 + offset, name=f"Merida {model} {year} - {colour}", brand="Merida", model=clean(sheet.cell(first, 2).value) or model,
             price=chosen["price"], mrp=chosen["mrp"], stock=sum(v["stockQuantity"] for v in variants), images=[image_path],
-            page="bikes-frames.html", label="Bikes & Frames", main="frames" if is_frame else ("mountain-bikes" if is_mtb else "road-and-hybrid-bikes"),
+            page="bikes-frames.html", label="Bikes & Frames", main=merida_main,
             sub="frames" if is_frame else "complete bicycles",
             description=f"Merida {model} {year} in {colour}. Choose an available size before checkout.",
             specs=["Brand : Merida", f"Year : {year}", f"Colour : {colour}"],

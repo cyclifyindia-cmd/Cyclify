@@ -5,9 +5,10 @@ const path = require('node:path');
 const cheerio = require('cheerio');
 const {deliveryFor, deliverySchemaFor, assertMerchantAvailability} = require('./fulfilment-policy');
 const root = path.resolve(__dirname,'..');
-assert.deepEqual(deliveryFor({id:900177,available:true}).transit,{min:3,max:3});
+assert.deepEqual(deliveryFor({id:900177,available:true}).transit,{min:3,max:6});
 for (const id of [7501,7502,7503,7504,7505,7506]) {
   assert.deepEqual(deliveryFor({id,available:true,deliveryText:'Delivery in 10–12 days'}).transit,{min:10,max:12});
+  assert.equal(deliveryFor({id,available:true}).shippingLabel,'tfsa-10-12-days');
   assert.deepEqual(deliveryFor({id,available:true}).handling,{min:0,max:0});
 }
 for (const product of [{available:false},{preorder:true},{priceOnRequest:true},{deliveryText:'Confirm custom build lead time'}]) {
@@ -34,7 +35,7 @@ feed('item').each((_,element)=>{
   }
   if (time) {
     checked++;
-    const expected=[7501,7502,7503,7504,7505,7506].includes(id)?{min:10,max:12}:{min:3,max:3};
+    const expected=[7501,7502,7503,7504,7505,7506].includes(id)?{min:10,max:12}:{min:3,max:6};
     assert.equal(time.transitTime.minValue,expected.min,id+': structured transit minimum');
     assert.equal(time.transitTime.maxValue,expected.max,id+': structured transit maximum');
     assert.equal(item.find('g\\:min_handling_time').text(),'0',id+': feed handling');
@@ -49,4 +50,4 @@ feed('item').each((_,element)=>{
   }
 });
 assert.ok(checked>6);
-console.log('Confirmed shipping verified for '+checked+' available product offers: standard 3 days, TFSA 10–12 days; no invented pre-order dates.');
+console.log('Confirmed shipping verified for '+checked+' available product offers: standard 3–6 days, TFSA 10–12 days; no invented pre-order dates.');

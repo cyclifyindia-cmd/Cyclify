@@ -1,14 +1,37 @@
 {
   "version": 1,
-  "confirmedAt": "2026-10-15",
+  "confirmedAt": "2026-12-27",
   "timeZone": "Asia/Kolkata",
-  "businessDays": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday"],
-  "handling": { "min": 0, "max": 0 },
-  "standardTransit": { "min": 3, "max": 3 },
+  "businessDays": [
+    "Monday",
+    "Tuesday",
+    "Wednesday",
+    "Thursday",
+    "Friday",
+    "Saturday"
+  ],
+  "handling": {
+    "min": 0,
+    "max": 0
+  },
+  "standardTransit": {
+    "min": 3,
+    "max": 6
+  },
   "overrides": [
     {
-      "productIds": [7501, 7502, 7503, 7504, 7505, 7506],
-      "transit": { "min": 10, "max": 12 },
+      "productIds": [
+        7501,
+        7502,
+        7503,
+        7504,
+        7505,
+        7506
+      ],
+      "transit": {
+        "min": 10,
+        "max": 12
+      },
       "shippingLabel": "tfsa-10-12-days"
     }
   ]
