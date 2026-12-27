@@ -30,8 +30,8 @@
 <script src="assets/js/supplier-products.js?v=b5ec98159d"></script>
 <script src="assets/js/fcc-products.js?v=4a457fa637"></script>
 <script src="assets/js/cadence-products.js?v=90922c9ca8"></script>
-<script src="assets/js/tfsa-products.js?v=39e9af9bee"></script>
-<script src="assets/js/expanded-products.js?v=e3e307cf7b"></script>
+<script src="assets/js/tfsa-products.js?v=20261227-year-end"></script>
+<script src="assets/js/expanded-products.js?v=20261227-year-end"></script>
 <style>
 
 *{
@@ -1169,7 +1169,7 @@ body{padding-bottom:88px;}
             "transitTime": {
               "@type": "QuantitativeValue",
               "minValue": 3,
-              "maxValue": 3,
+              "maxValue": 6,
               "unitCode": "DAY"
             }
           },
@@ -1239,6 +1239,17 @@ body{padding-bottom:88px;}
 </script>
 <link rel="stylesheet" href="assets/css/expanded-product.css?v=f59eb2abbd"><link rel="stylesheet" href="assets/css/winter-site.css?v=20261113-christmas-1" data-winter-theme>
 <script src="assets/js/winter-site.js?v=20261113-christmas-1" defer data-winter-motion></script>
+<style id="cyclify-store-fixes">
+.deal-mrp{color:#3f454e!important;font-size:13px!important;font-weight:700!important;text-decoration-color:#c62828!important}
+.product-whatsapp{display:inline-flex;align-items:center;gap:8px;margin:12px 0 4px;padding:12px 18px;border-radius:999px;background:#25d366;color:#10251a;font-weight:900;font-size:15px;text-decoration:none}
+.product-whatsapp:hover{background:#1fb857}
+.buying-info{margin-top:28px;padding:20px;border:1px solid #e7e9ed;border-radius:12px;background:#fafcfb}
+.buying-info h4{margin:0 0 12px;font-size:18px}
+.buying-info ul{margin:0;padding-left:18px;line-height:1.7;font-size:14px;color:#33383f}
+.buying-info a{color:#0b6e3c;font-weight:800}
+.spec-sparse-note{margin-top:16px;padding:14px 16px;border:1px solid #f0d9a8;border-radius:10px;background:#fffaf0;font-size:14px;line-height:1.55;color:#4a3a12}
+.spec-sparse-note a{color:#0b6e3c;font-weight:800}
+</style>
 </head>
 
 <body class="expanded-product-page">
@@ -1251,7 +1262,7 @@ body{padding-bottom:88px;}
 <a href="account.html" aria-label="Account" class="header-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 20.2c0-3.1-3.6-5.2-8-5.2s-8 2.1-8 5.2"></path><path d="M12 12a4.2 4.2 0 1 0 0-8.4 4.2 4.2 0 0 0 0 8.4Z"></path></svg></a>
 <a href="cart.html" aria-label="Cart" class="header-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5h2.2l1.6 9.4c.2 1 1 1.6 2 1.6h6.9c.9 0 1.7-.6 2-1.5L20 8H7.1"></path><path d="M10 20h.1"></path><path d="M17 20h.1"></path></svg><span class="cart-count" id="cartCount"></span></a>
 </div>
-</div><aside class="winter-product-banner" aria-label="Winter and Christmas at Cyclify"><div><span>CYCLIFY / WINTER &amp; CHRISTMAS</span><strong>A season for your next great ride.</strong><a href="winter-deals.html">Explore the winter collection ↗</a></div></aside>
+</div><aside class="winter-product-banner" aria-label="Year-End Sale at Cyclify"><div><span>CYCLIFY INDIA / YEAR-END SALE · 26–31 DECEMBER</span><strong>Premium cycles, parts &amp; accessories.</strong><a href="bikes-frames.html">Shop the Year-End Sale ↗</a></div></aside>
 
 
 <script>
@@ -1315,7 +1326,7 @@ else{cartCount.style.display="none";}
 </div><p class="expanded-gallery-help">Swipe or select a photo to explore. Tap the main image to enlarge.</p></div><div class="expanded-buy-panel"><h1 class="name" id="productName">Safety Labs XENO Matt Black Yellow</h1><div class="price-line" id="productPriceLine" aria-label="Cyclify deal price">
 <div class="deal-head"><img src="assets/Logo-dark.png" alt="Cyclify"><span class="deal-divider"></span><span class="deal-word" id="productDealWord">MRP</span></div>
 <div class="deal-main"><div class="deal-price" id="productPrice">₹2,190</div><div class="deal-off" id="productDiscount"></div></div>
-<div class="deal-meta"><div class="deal-mrp" id="productMrp">MRP ₹2,190</div><div class="deal-save" id="productSave"></div><div class="shipping-note"><span class="shipping-icon" aria-hidden="true">🚚</span><span>Free Shipping</span></div></div>
+<div class="deal-meta"><div class="deal-mrp" id="productMrp">MRP ₹2,190</div><div class="deal-save" id="productSave"></div><div class="shipping-note"><span class="shipping-icon" aria-hidden="true">🚚</span><span>Free shipping · Delivery in 3–6 days</span></div></div>
 </div><p class="expanded-tax">Inclusive of taxes. Free shipping across India.</p><section class="expanded-configurator" aria-label="Choose your product options"><div class="size-section" id="expandedBuildSection"><div class="size-label">Select Build</div><div id="expandedBuildOptions" class="size-options"></div></div><div class="size-section" id="sizeSection">
 
 <div class="size-label">Select Size</div>
@@ -1346,7 +1357,8 @@ Buy Now
 
 </button>
 
-</div><div class="product-fulfilment" id="productFulfilment" hidden=""></div><p class="expanded-overview">Safety Labs XENO Matt Black Yellow cycling helmet. Select an available size before checkout.</p><a class="expanded-spec-link" href="#expandedSpecifications">View specifications ↓</a></div></div>
+</div><div class="product-fulfilment" id="productFulfilment" hidden=""></div>
+<a class="product-whatsapp" href="https://wa.me/message/MLT2FFSAEYGIP1" target="_blank" rel="noopener">Ask on WhatsApp · 74184 98045</a><p class="expanded-overview">Safety Labs XENO Matt Black Yellow cycling helmet. Select an available size before checkout.</p><a class="expanded-spec-link" href="#expandedSpecifications">View specifications ↓</a></div></div>
 
 <section class="section specification-section" aria-labelledby="specificationTitle" id="expandedSpecifications">
 
@@ -1360,6 +1372,7 @@ Buy Now
 
 <div class="spec-highlights" id="specHighlights" aria-label="Key specifications"></div>
 <div class="spec-groups" id="specList"><ul><li>Brand : Safety Labs</li><li>Category : Adult Bike Helmet</li></ul></div>
+<section class="buying-info" aria-label="Buying information"><h4>Buying information</h4><ul><li id="buyingDelivery">Free shipping across India · Delivery in 3–6 days</li><li>Questions on size, fit or specifications? <a href="https://wa.me/message/MLT2FFSAEYGIP1" target="_blank" rel="noopener">Chat on WhatsApp (74184 98045)</a></li><li>Call <a href="tel:+917418498045">+91 74184 98045</a> or email <a href="mailto:admin@cyclify.in">admin@cyclify.in</a></li></ul></section>
 <div class="product-detail-stories" id="productDetailStories"></div>
 <section class="product-features-block" id="productFeaturesBlock" hidden="">
 <h3>Product Features</h3>
@@ -1407,7 +1420,7 @@ Related Products
 </div>
 
 <div class="feature">
-Fast Delivery
+Delivery in 3–6 days
 </div>
 
 <a class="feature" href="exchange-policy.html">7-Day Exchange</a>
@@ -2638,11 +2651,11 @@ itemCondition:"https://schema.org/NewCondition",
 seller:{"@type":"Organization","@id":"https://cyclify.in/#organization",name:"CYCLIFY INDIA",url:"https://cyclify.in/"},
 shippingDetails:{
 "@type":"OfferShippingDetails",
-...(!product.preorder&&!product.deliveryText&&product.available!==false?{deliveryTime:{
+...(!product.preorder&&product.available!==false?{deliveryTime:{
 "@type":"ShippingDeliveryTime",
 businessDays:{"@type":"OpeningHoursSpecification",dayOfWeek:["Monday","Tuesday","Wednesday","Thursday","Friday","Saturday"].map(day=>`https://schema.org/${day}`)},
 handlingTime:{"@type":"QuantitativeValue",minValue:0,maxValue:0,unitCode:"DAY"},
-transitTime:{"@type":"QuantitativeValue",minValue:3,maxValue:3,unitCode:"DAY"}
+transitTime:{"@type":"QuantitativeValue",minValue:/10\s*[–-]\s*12/.test(product.deliveryText||"")?10:3,maxValue:/10\s*[–-]\s*12/.test(product.deliveryText||"")?12:6,unitCode:"DAY"}
 }}:{}),
 shippingRate:{"@type":"MonetaryAmount",value:"0",currency:"INR"},
 shippingDestination:{"@type":"DefinedRegion",addressCountry:"IN"}
@@ -2714,23 +2727,23 @@ document.getElementById("productPrice").textContent=product.priceOnRequest?"Pric
 const mrpElement=document.getElementById("productMrp");
 const saveElement=document.getElementById("productSave");
 const discountElement=document.getElementById("productDiscount");
-mrpElement.textContent=mrp?`MRP ₹${mrp.toLocaleString("en-IN")}`:"";
+mrpElement.textContent=mrp>price?`MRP ₹${Math.round(mrp).toLocaleString("en-IN")}`:"";
 saveElement.textContent=saving?`Save ₹${window.CyclifyCampaign.formatPrice(saving)}`:"";
 discountElement.textContent=discount?`${discount}% OFF`:"";
-mrpElement.hidden=!mrp;
+mrpElement.hidden=!(mrp>price);
 saveElement.hidden=!saving;
 discountElement.hidden=!discount;
 const priceLine=document.getElementById("productPriceLine");
 if(priceLine){priceLine.classList.toggle("price-on-request",Boolean(product.priceOnRequest));}
 const dealWord=document.getElementById("productDealWord");
-if(dealWord){dealWord.textContent=product.priceLabel||"DEAL";}
+if(dealWord){dealWord.textContent=saving?(product.priceLabel||"DEAL"):"";dealWord.hidden=!saving;}
 }
 
 function renderProductFulfilment(){
 const fulfilment=document.getElementById("productFulfilment");
 const flags=[];
 if(Number(product.preorderDeposit)>0){flags.push(`<span class="fulfilment-pill deposit">₹${Number(product.preorderDeposit).toLocaleString("en-IN")} preorder deposit today</span>`);}
-if(product.deliveryText){flags.push(`<span class="fulfilment-pill">${product.deliveryText}</span>`);}
+flags.push(`<span class="fulfilment-pill">Free shipping · ${product.deliveryText||"Delivery in 3–6 days"}</span>`);
 if(product.customPainting){flags.push('<span class="fulfilment-pill paint">Custom painting available</span>');}
 fulfilment.innerHTML=flags.join("");
 fulfilment.hidden=!flags.length;
@@ -2772,13 +2785,15 @@ buyButton.disabled=!productAvailableForCart;
 buyButton.hidden=!productAvailableForCart;
 buyButton.textContent="Buy Now";
 }
+const buyingDelivery=document.getElementById("buyingDelivery");
+if(buyingDelivery){buyingDelivery.textContent=`Free shipping across India · ${product.deliveryText||"Delivery in 3–6 days"}`;}
 const shippingNote=document.querySelector(".shipping-note");
 if(shippingNote){
 shippingNote.classList.toggle("stock-unavailable",!productAvailableForCart);
 shippingNote.innerHTML=productAvailableForCart
 ?(product.deliveryText
-?`<span class="shipping-icon" aria-hidden="true">⏳</span><span>${product.deliveryText}</span>`
-:'<span class="shipping-icon" aria-hidden="true">🚚</span><span>Free Shipping</span>')
+?`<span class="shipping-icon" aria-hidden="true">🚚</span><span>Free shipping · ${product.deliveryText}</span>`
+:'<span class="shipping-icon" aria-hidden="true">🚚</span><span>Free shipping · Delivery in 3–6 days</span>')
 :'<span aria-hidden="true">●</span><span>Currently out of stock</span>';
 }
 }
@@ -3120,6 +3135,7 @@ specList.appendChild(group);
 });
 
 
+if(parsedSpecs.length<5){const note=document.createElement("p");note.className="spec-sparse-note";note.innerHTML='Full specifications for this product are being updated. For exact specs, sizing and availability, <a href="https://wa.me/message/MLT2FFSAEYGIP1" target="_blank" rel="noopener">ask us on WhatsApp (74184 98045)</a> or email <a href="mailto:admin@cyclify.in">admin@cyclify.in</a>.';specList.appendChild(note);}
 const productDetailStories=document.getElementById("productDetailStories");
 (product.detailStories||[]).forEach(detail=>{
 const article=document.createElement("article");
@@ -3200,7 +3216,7 @@ const lines=[
 "Hello Cyclify, I want to pre-order:",
 product.name,
 `Size: ${selectedSize||"To be confirmed"}`,
-product.deliveryText||"Delivery: 10–12 days",
+product.deliveryText||"Delivery: 3–6 days",
 product.customPainting?"Custom painting: Please share options":"",
 `Product: ${absoluteSiteUrl(cyclifyProductUrl(product.id))}`
 ].filter(Boolean);
@@ -3292,7 +3308,7 @@ window.location.href="checkout.html";
 
 </script>
 
-<script src="assets/js/expanded-product.js?v=d84db430ae"></script><script src="assets/js/site-footer.js?v=8dabfa0bae"></script>
+<script src="assets/js/expanded-product.js?v=d84db430ae"></script><script src="assets/js/site-footer.js?v=20261227-year-end"></script>
 <script type="module" src="assets/js/customer-data.js"></script>
 <script type="module" src="assets/js/product-reviews.js"></script>
 
