@@ -29,7 +29,7 @@
     @keyframes cyclifyDealGlaze{0%,24%{background-position:100% 0}70%,100%{background-position:-110% 0}}
     .cyclify-card-price-line,.cyclify-card-sub-line{display:flex;align-items:center;justify-content:space-between;min-width:0;gap:8px;white-space:nowrap}.cyclify-card-price-line{grid-area:price}.cyclify-card-sub-line{grid-area:sub;min-height:18px}
     .card .price{margin:0!important;font-size:23px!important;font-weight:760!important;letter-spacing:-.035em;line-height:1.05;color:#111318}
-    .card .mrp{display:inline-block;min-width:0;margin:0!important;overflow:hidden;color:#70747b!important;font-size:12px!important;font-weight:600;line-height:1.2;text-decoration:none!important;text-overflow:ellipsis;background:linear-gradient(to bottom,transparent 47%,rgba(158,91,25,.72) 48%,rgba(158,91,25,.72) 54%,transparent 55%)}
+    .card .mrp{display:inline-block;min-width:0;margin:0!important;overflow:hidden;color:#3f454e!important;font-size:13px!important;font-weight:700;line-height:1.25;text-decoration:line-through!important;text-decoration-color:#c62828!important;text-decoration-thickness:1.5px;text-overflow:ellipsis}
     .cyclify-card-saving{display:inline-flex;align-items:center;color:#087a3d;padding:0;font-size:12px;font-weight:800;line-height:1}
     .cyclify-card-discount{display:inline-flex;align-items:center;border-radius:6px;background:#ff5a00;color:#fff;padding:5px 7px;font-size:11px;font-weight:900;line-height:1;box-shadow:0 2px 5px rgba(255,90,0,.2)}
     .cyclify-card-actions{grid-area:actions;display:grid;grid-template-columns:minmax(0,1fr);gap:8px;margin-top:1px}
@@ -43,7 +43,7 @@
     .cyclify-card-cart-add.added{border-color:#087443;background:#ecfdf3;color:#087443}
     .cyclify-card-pricing .add:disabled{border-color:#d0d5dd!important;background:#eef0f3!important;color:#667085!important;box-shadow:none!important;cursor:not-allowed}
     .price-line .deal-save,.price-line .deal-off,.price-line .shipping-note{font-size:11.5px!important}.price-line .deal-save{padding:4px 9px!important}.price-line .deal-off{padding:5px 8px!important}.price-line .shipping-note{font-weight:800!important}
-    @container (max-width:220px){.cyclify-card-title{min-height:42px;padding:11px 9px 4px;font-size:12px!important}.card.cyclify-premium-card>.cyclify-card-product-image{height:140px!important;padding:4px 9px 6px!important}.card.cyclify-premium-card>.details{padding:0 9px 10px!important}.cyclify-card-pricing{gap:6px}.cyclify-card-deal-title{height:21px;gap:5px}.cyclify-card-deal-logo{width:69px!important;height:21px!important}.cyclify-card-deal-word{font-size:11.5px}.cyclify-card-price-line,.cyclify-card-sub-line{gap:5px}.card .price{font-size:18px!important}.card .mrp{font-size:9.5px!important}.cyclify-card-saving{font-size:9.5px}.cyclify-card-discount{font-size:9px;padding:4px 5px}.cyclify-card-actions{gap:6px}.cyclify-card-shipping{font-size:10px}.cyclify-card-pricing .bottom{grid-template-columns:minmax(0,1fr) 34px;gap:5px!important}.cyclify-card-pricing .add{min-height:34px!important;padding:7px 8px!important;font-size:10px!important}.cyclify-card-cart-add{width:34px;height:34px}.cyclify-card-cart-add svg{width:17px;height:17px}}
+    @container (max-width:220px){.cyclify-card-title{min-height:42px;padding:11px 9px 4px;font-size:12px!important}.card.cyclify-premium-card>.cyclify-card-product-image{height:140px!important;padding:4px 9px 6px!important}.card.cyclify-premium-card>.details{padding:0 9px 10px!important}.cyclify-card-pricing{gap:6px}.cyclify-card-deal-title{height:21px;gap:5px}.cyclify-card-deal-logo{width:69px!important;height:21px!important}.cyclify-card-deal-word{font-size:11.5px}.cyclify-card-price-line,.cyclify-card-sub-line{gap:5px}.card .price{font-size:18px!important}.card .mrp{font-size:11px!important}.cyclify-card-saving{font-size:9.5px}.cyclify-card-discount{font-size:9px;padding:4px 5px}.cyclify-card-actions{gap:6px}.cyclify-card-shipping{font-size:10px}.cyclify-card-pricing .bottom{grid-template-columns:minmax(0,1fr) 34px;gap:5px!important}.cyclify-card-pricing .add{min-height:34px!important;padding:7px 8px!important;font-size:10px!important}.cyclify-card-cart-add{width:34px;height:34px}.cyclify-card-cart-add svg{width:17px;height:17px}}
     @media(min-width:760px){.products{grid-template-columns:repeat(3,minmax(0,1fr))!important;gap:16px!important;padding:16px!important}.card.cyclify-premium-card>.cyclify-card-product-image{height:205px!important}}
     @media(min-width:1120px){.products{grid-template-columns:repeat(4,minmax(0,1fr))!important;gap:18px!important;padding:18px!important}.card.cyclify-premium-card>.cyclify-card-product-image{height:220px!important}}
     @media(prefers-reduced-motion:reduce){.cyclify-card-deal-word{animation:none;background-position:50% 0}.card.cyclify-premium-card{transition:none!important}}
@@ -69,6 +69,18 @@
     .cyclify-footer__bottom{border-top:1px solid rgba(255,255,255,.12)}
     .cyclify-footer__bottom-inner{width:min(1180px,100%);margin:0 auto;padding:17px 24px;display:flex;align-items:center;justify-content:space-between;gap:20px;color:#bfc3ca;font-size:13px;line-height:1.4}
     @media(max-width:760px){.cyclify-footer{margin-top:24px}.cyclify-footer__inner{grid-template-columns:1fr 1fr;gap:30px 24px;padding:32px 20px 24px}.cyclify-footer__brand{grid-column:1/-1}.cyclify-footer__brand img{height:58px;width:min(230px,80%)}.cyclify-footer__brand-copy{margin-top:12px;font-size:14px}.cyclify-footer__vision{margin-top:17px;padding-top:15px}.cyclify-footer__bottom-inner{padding:15px 20px;align-items:flex-start;flex-direction:column;gap:4px}}
+    .cyclify-footer__contact{display:grid;gap:10px;margin-top:20px;font-size:15px;line-height:1.45}
+    .cyclify-footer__contact a{color:#fff;text-decoration:none;font-weight:700}
+    .cyclify-footer__contact a:hover{text-decoration:underline}
+    .cyclify-footer__whatsapp{display:inline-flex;align-items:center;gap:8px;width:max-content;max-width:100%;padding:11px 16px;border-radius:999px;background:#25d366;color:#10251a!important;font-weight:900}
+    .cyclify-footer__instagram{display:inline-flex;align-items:center;gap:8px;width:max-content;max-width:100%;padding:10px 15px;border:1px solid rgba(255,255,255,.35);border-radius:999px;color:#fff!important;font-weight:800}
+    .cyclify-footer__instagram:hover{border-color:#ff8a45;color:#ff8a45!important;text-decoration:none!important}
+    .cyclify-footer__instagram svg{width:18px;height:18px;fill:none;stroke:currentColor;stroke-width:1.9;flex:none}
+    .cyclify-whatsapp-float{position:fixed;right:16px;bottom:16px;z-index:9990;display:inline-flex;align-items:center;gap:8px;padding:12px 16px;border:1px solid rgba(16,37,26,.18);border-radius:999px;background:#25d366;color:#10251a;font-family:Arial,Helvetica,sans-serif;font-size:14px;font-weight:900;line-height:1;text-decoration:none;box-shadow:0 10px 28px rgba(16,24,40,.28)}
+    .cyclify-whatsapp-float:hover,.cyclify-whatsapp-float:focus-visible{background:#1fb857;outline:3px solid rgba(37,211,102,.35)}
+    .cyclify-whatsapp-float svg{width:20px;height:20px;fill:currentColor;flex:none}
+    @media(max-width:640px){.cyclify-whatsapp-float{right:12px;bottom:86px;padding:11px 14px;font-size:13px}}
+    img.cyclify-img-fallback{object-fit:contain!important;background:#fff!important;padding:18px!important}
     @media(max-width:420px){.cyclify-footer__inner{grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:24px 16px;padding-left:16px;padding-right:16px}.cyclify-footer__brand{grid-column:1/-1}.cyclify-footer__heading{margin-bottom:12px;font-size:16px}.cyclify-footer__links{gap:10px}.cyclify-footer__links a{width:auto;font-size:13px}.cyclify-footer__bottom-inner{padding-left:16px;padding-right:16px}}
   `;
   document.head.appendChild(style);
@@ -102,17 +114,17 @@
     }
     const formatMoney = value => Number(value).toLocaleString('en-IN', {minimumFractionDigits:Number.isInteger(Number(value))?0:2, maximumFractionDigits:2});
     priceElement.textContent = `\u20B9${formatMoney(price)}`;
-    mrpElement.textContent = mrp ? `MRP \u20B9${mrp.toLocaleString("en-IN")}` : "";
-    mrpElement.hidden = !mrp;
+    mrpElement.textContent = mrp > price ? `MRP \u20B9${Math.round(mrp).toLocaleString("en-IN")}` : "";
+    mrpElement.hidden = !(mrp > price);
     const saving = mrp > price ? Math.round((mrp - price) * 100) / 100 : 0;
     const discount = saving ? Math.round((saving / mrp) * 100) : 0;
     const pricing = document.createElement("div");
     pricing.className = "cyclify-card-pricing";
     const dealTitle = document.createElement("div");
     dealTitle.className = "cyclify-card-deal-title";
-    dealTitle.setAttribute("aria-label", "Cyclify Deal");
-    dealTitle.innerHTML = '<img class="cyclify-card-deal-logo" src="/assets/Logo-dark.png" alt="Cyclify"><span class="cyclify-card-deal-word" aria-hidden="true">DEAL</span>';
-    if(/^2XU\b/i.test(titleElement?.textContent||'')){
+    dealTitle.setAttribute("aria-label", saving ? "Cyclify Deal" : "Cyclify");
+    dealTitle.innerHTML = '<img class="cyclify-card-deal-logo" src="/assets/Logo-dark.png" alt="Cyclify">' + (saving ? '<span class="cyclify-card-deal-word" aria-hidden="true">DEAL</span>' : '');
+    if(saving && /^2XU\b/i.test(titleElement?.textContent||'')){
       dealTitle.setAttribute('aria-label','Cyclify Special Promo');
       const label=dealTitle.querySelector('.cyclify-card-deal-word');
       label.textContent='SPECIAL PROMO';label.style.fontSize='10px';label.style.letterSpacing='0';
@@ -140,7 +152,7 @@
     const originalShippingElements = [...card.querySelectorAll(".ship")];
     const unavailableText = originalShippingElements.map(element=>(element.textContent||"").trim()).find(value=>/out\s*of\s*stock|coming\s*soon|contact for more info/i.test(value));
     const outOfStock = Boolean(unavailableText);
-    const deliveryText = originalShippingElements.map(element=>(element.textContent||"").trim()).find(value=>/10\s*[–-]\s*12\s*day/i.test(value));
+    const deliveryText = originalShippingElements.map(element=>(element.textContent||"").trim()).find(value=>/\d+\s*[–-]\s*\d+\s*days?/i.test(value));
     const stockLabel = /coming\s*soon/i.test(unavailableText||"") ? "Coming Soon" : (/contact for more info/i.test(unavailableText||"") ? "Contact for More Info" : "Out of Stock");
     originalShippingElements.forEach(element => element.remove());
     const shippingElement = document.createElement("span");
@@ -148,7 +160,7 @@
     shippingElement.innerHTML = outOfStock
       ? '<span aria-hidden="true">&#9679;</span><span>'+stockLabel+'</span>'
       : '<span aria-hidden="true">&#10003;</span><span>Free Shipping</span>';
-    if (!outOfStock && deliveryText) shippingElement.textContent = deliveryText;
+    if (!outOfStock && deliveryText) shippingElement.textContent = /10\s*[–-]\s*12/.test(deliveryText) ? deliveryText.replace(/\d+\s*[–-]\s*\d+\s*(working\s*)?days?/i, "10–12 days") : deliveryText.replace(/\d+\s*[–-]\s*\d+\s*(working\s*)?days?/i, "3–6 days");
     const actions = document.createElement("div");
     actions.className = "cyclify-card-actions";
     pricing.appendChild(actions);
@@ -230,38 +242,45 @@
   footer.innerHTML = `
     <div class="cyclify-footer__inner">
       <section class="cyclify-footer__brand" aria-label="About Cyclify">
-        <a href="index.html" aria-label="Cyclify home"><img src="assets/logo-footer.webp" alt="Cyclify" width="700" height="205" loading="lazy" decoding="async"></a>
+        <a href="/index.html" aria-label="Cyclify home"><img src="/assets/logo-footer.webp" alt="Cyclify" width="700" height="205" loading="lazy" decoding="async"></a>
         <p class="cyclify-footer__brand-copy">Cyclify is located in Tuticorin, India.</p>
         <div class="cyclify-footer__vision"><strong>Vision</strong><span>Premium rides, honest prices.</span></div>
+        <div class="cyclify-footer__contact">
+          <a class="cyclify-footer__whatsapp" href="https://wa.me/message/MLT2FFSAEYGIP1" target="_blank" rel="noopener">Chat on WhatsApp</a>
+          <a class="cyclify-footer__instagram" href="https://www.instagram.com/cyclify_india/" target="_blank" rel="noopener" aria-label="Cyclify India on Instagram, @cyclify_india"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.2" cy="6.8" r="1" fill="currentColor" stroke="none"/></svg><span>@cyclify_india</span></a>
+          <span>Call / WhatsApp: <a href="tel:+917418498045">+91 74184 98045</a></span>
+          <span>Email: <a href="mailto:admin@cyclify.in">admin@cyclify.in</a></span>
+          <span>Free shipping across India · Delivery in 3–6 days (TFSA frames 10–12 days)</span>
+        </div>
       </section>
       <nav aria-label="Popular cycling categories">
         <h2 class="cyclify-footer__heading">Popular Categories</h2>
         <div class="cyclify-footer__links">
-          <a href="smart-trainers.html">Smart Trainers</a>
-          <a href="bike-computers.html">Bike Computers</a>
-          <a href="bike-lights.html">Bike Lights</a>
-          <a href="carbon-wheelsets.html">Carbon Wheelsets</a>
-          <a href="cycling-helmets.html">Cycling Helmets</a>
-          <a href="bike-drivetrain.html">Drivetrain Components</a>
+          <a href="/smart-trainers.html">Smart Trainers</a>
+          <a href="/bike-computers.html">Bike Computers</a>
+          <a href="/bike-lights.html">Bike Lights</a>
+          <a href="/carbon-wheelsets.html">Carbon Wheelsets</a>
+          <a href="/cycling-helmets.html">Cycling Helmets</a>
+          <a href="/bike-drivetrain.html">Drivetrain Components</a>
         </div>
       </nav>
       <nav aria-label="Information">
         <h2 class="cyclify-footer__heading">Information</h2>
         <div class="cyclify-footer__links">
-          <a href="about-us.html">About Us</a>
-          <a href="guides.html">Cycling Guides</a>
-          <a href="contact-us.html">Contact Us</a>
-          <a href="terms-and-conditions.html">Terms &amp; Conditions</a>
-          <a href="exchange-policy.html">Exchange Policy</a>
-          <a href="privacy-policy.html">Privacy Policy</a>
+          <a href="/about-us.html">About Us</a>
+          <a href="/guides.html">Cycling Guides</a>
+          <a href="/contact-us.html">Contact Us</a>
+          <a href="/terms-and-conditions.html">Terms &amp; Conditions</a>
+          <a href="/exchange-policy.html">Exchange Policy</a>
+          <a href="/privacy-policy.html">Privacy Policy</a>
         </div>
       </nav>
       <nav aria-label="Our services">
         <h2 class="cyclify-footer__heading">Our Services</h2>
         <div class="cyclify-footer__links">
           <a href="https://wa.me/message/MLT2FFSAEYGIP1?text=Hi%20Cyclify,%20I%20want%20to%20track%20my%20order">Track Order</a>
-          <a href="shipping-policy.html">Shipping Policy</a>
-          <a href="used-market.html">Used Market</a>
+          <a href="/shipping-policy.html">Shipping Policy</a>
+          <a href="/used-market.html">Used Market</a>
         </div>
       </nav>
     </div>
@@ -270,4 +289,33 @@
     </div>
   `;
   document.body.appendChild(footer);
+
+  if (!document.querySelector(".cyclify-whatsapp-float")) {
+    const whatsapp = document.createElement("a");
+    whatsapp.className = "cyclify-whatsapp-float";
+    whatsapp.href = "https://wa.me/message/MLT2FFSAEYGIP1";
+    whatsapp.target = "_blank";
+    whatsapp.rel = "noopener";
+    whatsapp.setAttribute("aria-label", "Chat with Cyclify on WhatsApp, 74184 98045");
+    whatsapp.innerHTML = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm5.2 14.2c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.4-.7-2.9-1.2-4.7-4.1-4.9-4.3-.1-.2-1.1-1.5-1.1-2.9s.7-2 1-2.3c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.9 2.1c.1.2.1.4 0 .6l-.4.6-.4.5c-.1.1-.3.3-.1.6.2.3.8 1.4 1.8 2.2 1.2 1.1 2.3 1.5 2.6 1.6.3.1.5.1.7-.1l1-1.2c.2-.3.4-.2.7-.1l2.1 1c.3.2.5.3.6.4 0 .1 0 .7-.2 1.3Z"/></svg><span>WhatsApp us</span>';
+    document.body.appendChild(whatsapp);
+  }
+
+  // Broken or blank product images fall back to the real Cyclify logo instead
+  // of leaving an empty box. The guard prevents an error loop.
+  document.addEventListener("error", event => {
+    const img = event.target;
+    if (!img || img.tagName !== "IMG" || img.dataset.cyclifyFallback === "true") return;
+    img.dataset.cyclifyFallback = "true";
+    img.classList.add("cyclify-img-fallback");
+    img.src = "/assets/Logo-dark.png";
+    if (!img.alt) img.alt = "Cyclify";
+  }, true);
+  document.querySelectorAll("img").forEach(img => {
+    if (!img.getAttribute("src")) {
+      img.dataset.cyclifyFallback = "true";
+      img.classList.add("cyclify-img-fallback");
+      img.src = "/assets/Logo-dark.png";
+    }
+  });
 })();
