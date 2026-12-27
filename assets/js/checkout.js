@@ -295,7 +295,7 @@ async function render() {
     byId("depositTotal").textContent = `\u20B9${checkoutMoney(depositTotal)}`;
     byId("totalLabel").innerHTML = "Payable now<small>\u20B91 preorder deposit per TFSA frame</small>";
     byId("savingNote").innerHTML = '<span aria-hidden="true">✓</span> Remaining frame balance is payable only after size and custom-paint confirmation';
-    byId("deliveryTiming").innerHTML = "<strong>FREE delivery</strong> in approximately 10–12 days after final order confirmation.";
+    byId("deliveryTiming").innerHTML = "<strong>FREE delivery</strong> for TFSA frames in 10–12 days after final order confirmation. Any other items are delivered in 3–6 days.";
     if (paymentReady) paymentStatus.textContent = "Only the clearly shown preorder deposit is charged now. The remaining frame balance is collected after Cyclify confirms your size and custom paint.";
   }
   byId("total").textContent = `\u20B9${checkoutMoney(cartTotal(list))}`;

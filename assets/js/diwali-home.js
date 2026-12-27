@@ -37,11 +37,10 @@
   window.setInterval(updateCampaign, 60000);
 })();
 
-// Quiet, layered snowfall for the Winter Festival hero. The flakes are drawn
-// as soft photographic particles rather than decorative icons, with wide
-// spacing and three depth planes so the artwork remains the focal point.
+// Snowfall disabled for the Year-End Sale hero (26-31 Dec 2026).
 (function () {
   'use strict';
+  return; // Year-End Sale: no snowfall
   const hero = document.querySelector('.diwali-home-hero');
   if (!hero || matchMedia('(prefers-reduced-motion: reduce)').matches) return;
   const canvas = document.createElement('canvas');
